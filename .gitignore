@@ -1,6 +1,2 @@
 .idea/
 cmake-build-*/
-*.o
-*.out
-*.exe
-.DS_Store
